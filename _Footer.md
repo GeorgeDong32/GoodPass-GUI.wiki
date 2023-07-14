@@ -1,0 +1,1 @@
+> Copyright (c) GeorgeDog32. All rights reserved.
